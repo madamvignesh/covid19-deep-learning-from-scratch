@@ -19,7 +19,7 @@ All experiments were conducted on preprocessed clinical indicators, features, an
 | Neural Network Configuration | Optimization Method | Training Loss | Training Accuracy | Test Accuracy |
 | :--- | :--- | :---: | :---: | :---: |
 | Single Hidden-Layer (Baseline) | Batch Gradient Descent | 0.5495 | 92.67% | 92.63% |
-| Three Hidden-Layer (Deep) | Batch Gradient Descent | 0.5498 | 92.67% | 92.61% |
+| Three Hidden-Layer (Deep) | Batch Gradient Descent | 0.5498 | 44.63% | 44.65% |
 | **Single Hidden-Layer (Best)** | **Mini-Batch Gradient Descent** | **0.1234** | **94.46%** | **94.34%** |
 
 ### Key Takeaways:
